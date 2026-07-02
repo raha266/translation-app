@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translate App</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="language.js"></script>
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Translation Area -->
+        <div class="text">
+            <textarea id="fromtext" placeholder="Enter text"></textarea>
+            <textarea id="totext" placeholder="Translate"></textarea>
+        </div>
+        <!-- Select Area -->
+        <div class="selectArea">
+            <div class="select select1">
+                <img src="mic.svg" alt="Microphone" class="speaker" id="from">
+                <img src="copy.svg" alt="Copy" class="copy" id="from">
+                <select id="fselect">
+                </select>
+            </div>
+            <div class="select select2">
+                <img src="mic.svg" alt="Microphone" class="speaker" id="to">
+                <img src="copy.svg" alt="Copy" class="copy" id="to">
+                <select id="sselect">
+                </select>
+            </div>
+        </div>
+        <button class="translate">Translate</button>
+    </div>
+</body>
+
+</html>
